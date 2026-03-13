@@ -1,0 +1,13 @@
+{
+  "name": "delu-demo",
+  "version": "1.0.0",
+  "description": "E2E demo for the ServiceRegistry + AgentCommerceHub stack",
+  "type": "module",
+  "scripts": {
+    "demo": "node run.js",
+    "start": "node run.js"
+  },
+  "dependencies": {
+    "viem": "^2.0.0"
+  }
+}
